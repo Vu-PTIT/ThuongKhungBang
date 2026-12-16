@@ -1,0 +1,13 @@
+node_modules/
+target/
+dist/
+*.log
+.qa/
+screenshots/
+artexample/
+tests/
+mat-than.png
+refs.jpg
+*.jpg
+*.jpeg
+*.mp4
